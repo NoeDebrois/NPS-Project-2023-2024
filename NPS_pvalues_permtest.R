@@ -5,7 +5,7 @@ library(lubridate)
 ## DATA LOADER #################################################################
 ################################################################################
 # Chemin vers le dossier contenant les fichiers
-chemin_dossier <- "/Users/simontrottier/Documents/Polimi/Nonparametric stat/stat_project/Data_final_c/"
+chemin_dossier <- "your_path"
 # Obtenir la liste des fichiers dans le dossier
 fichiers <- list.files(path = chemin_dossier, pattern = "\\.csv", full.names = TRUE)
 # Initialiser une liste pour stocker les données
@@ -116,6 +116,6 @@ noms_matrices <- c(as.character(c(0:B)))
 dimnames(RP)[[3]] <- noms_matrices
 
 # Spécifier le chemin complet vers le fichier de sortie
-chemin_fichier <- "/Users/simontrottier/Documents/Polimi/Nonparametric stat/stat_project/EXPORT_Perm_tmax.csv"
+chemin_fichier <- "your_path"
 # Exporter le dataframe en format CSV
 write.csv(RP, file = chemin_fichier, row.names = TRUE)
