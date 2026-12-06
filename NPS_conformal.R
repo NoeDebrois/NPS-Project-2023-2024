@@ -5,7 +5,7 @@ library(lubridate)
 ## DATA LOADER #################################################################
 ################################################################################
 # Chemin vers le dossier contenant les fichiers
-chemin_dossier <- "/Users/simontrottier/Documents/Polimi/Nonparametric stat/stat_project/Data_final_c/"
+chemin_dossier <- "your_path"
 # Obtenir la liste des fichiers dans le dossier
 fichiers <- list.files(path = chemin_dossier, pattern = "\\.csv", full.names = TRUE)
 # Initialiser une liste pour stocker les données
